@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "7RKPW4VBHX.com.ravencore.shadow",
+        "paths": [ "/open/*" ]
+      }
+    ]
+  }
+}
