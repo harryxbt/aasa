@@ -1,0 +1,26 @@
+  <!DOCTYPE html>
+  <html>
+  <head>
+      <title>Redirecting...</title>
+      <meta charset="utf-8">
+      <script>
+          // Extract all query parameters and redirect to Cloud Function
+          const urlParams = new URLSearchParams(window.location.search);
+          const cloudFunctionUrl =
+  'https://europe-west2-shadow-3190b.cloudfunctions.net/trackClick';
+
+          if (urlParams.toString()) {
+              window.location.replace(cloudFunctionUrl + '?' + urlParams.toString());
+          } else {
+              // Fallback if no parameters
+              window.location.replace('https://joinshadow.app');
+          }
+      </script>
+      <noscript>
+          <meta http-equiv="refresh" content="0;url=https://joinshadow.app">
+      </noscript>
+  </head>
+  <body>
+      <p>Redirecting...</p>
+  </body>
+  </html>
